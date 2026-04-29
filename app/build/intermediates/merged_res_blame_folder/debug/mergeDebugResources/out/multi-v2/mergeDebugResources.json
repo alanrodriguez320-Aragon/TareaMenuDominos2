@@ -1,0 +1,81 @@
+{
+    "logs": [
+        {
+            "outputFile": "fesa.alan.tareamenudominos2.app-debug-4:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\AlanR\\AndroidStudioProjects\\TareaMenuDominos2\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,13,20",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "16,562,860",
+                        "endLines": "11,18,28",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "556,854,1295"
+                    },
+                    "to": {
+                        "startLines": "13,24,30",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "649,1194,1491",
+                        "endLines": "23,29,38",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "1189,1486,1926"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\AlanR\\AndroidStudioProjects\\TareaMenuDominos2\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "54",
+                        "endOffsets": "66"
+                    },
+                    "to": {
+                        "startLines": "6",
+                        "startColumns": "4",
+                        "startOffsets": "236",
+                        "endColumns": "54",
+                        "endOffsets": "286"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\AlanR\\AndroidStudioProjects\\TareaMenuDominos2\\app\\src\\main\\res\\values\\themes.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "6",
+                        "endColumns": "12",
+                        "endOffsets": "369"
+                    },
+                    "to": {
+                        "startLines": "7",
+                        "startColumns": "4",
+                        "startOffsets": "291",
+                        "endLines": "12",
+                        "endColumns": "12",
+                        "endOffsets": "644"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\AlanR\\AndroidStudioProjects\\TareaMenuDominos2\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "4,1,2,3",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "153,16,63,109",
+                        "endColumns": "43,46,45,43",
+                        "endOffsets": "192,58,104,148"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,99,146,192",
+                        "endColumns": "43,46,45,43",
+                        "endOffsets": "94,141,187,231"
+                    }
+                }
+            ]
+        }
+    ]
+}

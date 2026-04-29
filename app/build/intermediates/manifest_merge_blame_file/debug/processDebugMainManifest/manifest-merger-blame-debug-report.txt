@@ -1,0 +1,58 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="fesa.alan.tareamenudominos2"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:4:22-64
+12
+13    <application
+13-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:6:5-23:19
+14        android:allowBackup="true"
+14-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:7:9-35
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:icon="@mipmap/ic_launcher"
+17-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:8:9-43
+18        android:label="@string/app_name"
+18-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:9:9-41
+19        android:roundIcon="@mipmap/ic_launcher_round"
+19-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:10:9-54
+20        android:supportsRtl="true"
+20-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:11:9-35
+21        android:theme="@style/AppTheme"
+21-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:12:9-40
+22        android:usesCleartextTraffic="true" >
+22-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:13:9-44
+23        <activity
+23-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:14:9-77
+24            android:name="fesa.alan.tareamenudominos2.PizzasActivity"
+24-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:14:19-49
+25            android:exported="false" />
+25-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:14:50-74
+26        <activity
+26-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:15:9-22:20
+27            android:name="fesa.alan.tareamenudominos2.MainActivity"
+27-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:16:13-41
+28            android:exported="true" >
+28-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:17:13-36
+29            <intent-filter>
+29-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:18:13-21:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:19:17-69
+30-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:19:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:20:17-77
+32-->C:\Users\AlanR\AndroidStudioProjects\TareaMenuDominos2\app\src\main\AndroidManifest.xml:20:27-74
+33            </intent-filter>
+34        </activity>
+35    </application>
+36
+37</manifest>
